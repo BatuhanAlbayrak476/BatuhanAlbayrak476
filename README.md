@@ -1,16 +1,21 @@
-## Hi there 👋
+### Merhaba, ben Batuhan Albayrak 👋
 
-<!--
-**BatuhanAlbayrak476/BatuhanAlbayrak476** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**İstanbul Topkapı Üniversitesi** **Yönetim Bilişim Sistemleri (3. Sınıf)** öğrencisiyim. **C#**, **C++**, **Python** ve **SQL / Microsoft SQL Server** odaklı form uygulamaları, veritabanı yapıları ve otomasyon projeleri geliştiriyorum.
 
-Here are some ideas to get you started:
+- 💻 **Programlama:** C#, SQL, C++, Python
+- 🗄️ **Veritabanı:** Microsoft SQL Server, T-SQL, ADO.NET, Parametreli SQL Sorguları
+- 🖥️ **Uygulama / Web & Araçlar:** Windows Forms, HTML, CSS, SMTP E-posta Entegrasyonu, Wireshark, Visual Studio, SSMS
+- 🌍 **Diller:** Türkçe (Ana dil), İngilizce (Pre-Intermediate - Manhattan Language NY), Boşnakça, Sırpça, Hırvatça
+- 🎯 **Hedef:** Yazılım geliştirme alanında staj yaparak teknik becerilerimi gerçek projelerde ilerletmek
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Öne Çıkan Projeler
+- **Domain ve Hosting Takip Otomasyonu** — C# Windows Forms, SQL Server, SMTP hatırlatma akışı
+- **Görüntü Tabanlı Steganografi** — C# Windows Forms, LSB metin gizleme/çıkarma, piksel işlemleri
+- **Araç Kiralama Veritabanı** — Microsoft SQL Server ilişkisel veritabanı yapısı
+- **Ayakkabı Üretim ve Sipariş Yönetimi** — C# Windows Forms, SQL Server, üretim & malzeme hesaplamaları
+
+### İletişim
+- **LinkedIn:** [batuhan-albayrak-0a7195384](https://www.linkedin.com/in/batuhan-albayrak-0a7195384)
+- **E-posta:** batuhanalbayrak267@gmail.com
+
+
